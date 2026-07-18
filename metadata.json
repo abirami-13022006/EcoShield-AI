@@ -1,0 +1,11 @@
+{
+  "name": "EcoShield AI",
+  "description": "EcoShield AI is India's Environmental Crime Intelligence Platform, leveraging AI, GIS mapping, and citizen reporting to protect rivers, prevent waste burning, and stop illegal dumping.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
